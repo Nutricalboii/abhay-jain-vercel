@@ -24,7 +24,7 @@ export function SiteChrome({ active, children }: { active: SiteSection; children
       <header className="site-header">
         <div className="site-menu">
           <button className="site-menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen((open) => !open)}>
-            Menu <span aria-hidden="true">{menuOpen ? '−' : '+'}</span>
+            <span>Menu</span><span className="site-menu-icon" aria-hidden="true">{menuOpen ? '×' : '☰'}</span>
           </button>
           <nav id="primary-navigation" className={`site-nav${menuOpen ? ' is-open' : ''}`} aria-label="Primary">
             {navigation.map((item) => (

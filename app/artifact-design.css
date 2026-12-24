@@ -111,11 +111,13 @@ html {
 .portfolio-shell .site-footer { color: #4b5868; border-top-color: #d9e0e6; }
 .portfolio-shell .site-footer a:hover { color: var(--amber); }
 @media (max-width: 760px) {
-  .portfolio-shell .site-header { width: calc(100% - 32px); height: 80px; min-height: 80px; gap: 16px; align-items: flex-start; padding: 16px 0; }
-  .portfolio-shell .site-menu-toggle { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 48px; padding: 0 16px; border: 1px solid #172435; background: #fff; color: var(--navy); font-size: .9375rem; font-weight: 600; letter-spacing: .02em; cursor: pointer; }
-  .portfolio-shell .site-menu-toggle span { font-size: 1.25rem; font-weight: 400; line-height: 1; }
+  .portfolio-shell .site-header { width: 100%; height: 72px; min-height: 72px; gap: 16px; align-items: center; padding: 12px 16px; }
+  .portfolio-shell .site-menu-toggle { display: flex; align-items: center; justify-content: space-between; width: 124px; min-height: 42px; margin-left: auto; padding: 0 13px; border: 1px solid #172435; border-radius: 3px; background: #fff; color: var(--navy); font-size: .875rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; transition: background-color .18s ease, color .18s ease; }
+  .portfolio-shell .site-menu-toggle:hover, .portfolio-shell .site-menu-toggle:focus-visible { background: var(--navy); color: #fff; }
+  .portfolio-shell .site-menu-toggle > span:first-child { font-size: .75rem; }
+  .portfolio-shell .site-menu-icon { font-size: 1rem; font-weight: 400; line-height: 1; }
   .portfolio-shell .site-menu .site-nav { display: none; }
-  .portfolio-shell .site-menu .site-nav.is-open { position: absolute; top: 56px; left: 0; z-index: 20; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; max-width: none; width: 100%; padding: 8px; border: 1px solid #d9e0e6; border-top: 0; background: #fff; }
+  .portfolio-shell .site-menu .site-nav.is-open { position: absolute; top: 56px; right: 0; left: auto; z-index: 20; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; max-width: 260px; width: min(260px, calc(100vw - 32px)); padding: 8px; border: 1px solid #d9e0e6; border-radius: 3px; background: #fff; box-shadow: 0 10px 24px rgba(23,36,53,.12); }
   .portfolio-shell .site-menu .site-nav.is-open a { min-height: 48px; justify-content: center; font-size: .9375rem; letter-spacing: 0; }
   .portfolio-shell .nav-cta { padding: 0 10px !important; }
   .portfolio-shell .hero-shell { padding: 24px 0; }
