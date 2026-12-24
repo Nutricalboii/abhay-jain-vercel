@@ -2235,10 +2235,11 @@ button:focus-visible {
   }
   .hero-shell .portrait-img {
     width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
-    object-fit: contain;
+    height: auto !important;
+    aspect-ratio: auto;
+    object-fit: contain !important;
     object-position: center;
+    display: block;
   }
 }
 
